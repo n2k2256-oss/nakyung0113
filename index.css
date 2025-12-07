@@ -1,0 +1,246 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ul {
+    list-style: none;
+}
+a {
+    text-decoration: none;
+    color: inherit;
+}
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: rgb(255, 253, 238);
+}
+.site-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+    z-index: 100;
+    background: transparent;
+}
+.site-header nav ul {
+    display: flex;
+    gap: 32px;
+}
+.site-header nav a {
+    font-family: "Outfit", sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    color: rgb(19, 19, 19);
+}
+.main {
+    height: 100vh;
+    background: url(img/background.png) no-repeat center;
+    background-size: cover;
+}
+.main h2 {
+    padding-top: 500px;
+    padding-left: 50px;
+}
+.about-main {
+    height: 100vh;
+    background: url(img/background_1.png) no-repeat center;
+    background-size: cover;
+}
+h2.main-title {
+    font-family: "Outfit", sans-serif;
+    font-size: 45px;
+    padding-top: 400px;
+    padding-left: 40px;
+    color: rgb(255, 253, 238);
+}
+.loop-wrap {
+    display: flex;
+    white-space: nowrap;
+    overflow: hidden;
+    background-color: rgb(255, 253, 238);
+}
+.loop-text {
+    font-size: 64px;
+    font-weight: 700;
+    padding-right: 20px;
+    animation: loop 10s linear infinite;
+}
+@keyframes loop {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-100%); }
+}
+.dumpling {
+    background-color: rgb(255, 253, 238);
+    display: flex;
+    gap: 60px;
+    padding: 120px 50px;
+}
+.dumpling-img {
+    width: 450px;
+}
+.dumpling-text {
+    font-size: 15px;
+    line-height: 1.7;
+    color: rgb(54, 54, 54);
+    text-align: left;
+    padding-left: 70px;
+}
+.dumpling-text h3 {
+    font-family: "Poppins", sans-serif;
+    font-size: 50px;
+    font-weight: 700;
+    padding-top: 50px;
+    color: #000;
+}
+.dumpling-text h3:hover {
+    color: rgb(255, 87, 40);
+}
+.about-title {
+    text-align: center;
+    font-family: "Poppins", sans-serif;
+    font-size: 35px;
+    padding-top: 80px;
+}
+.about-subtitle {
+    text-align: center;
+    font-size: 15px;
+    color: #333;
+}
+.card {
+    padding: 100px 0;
+    background: rgb(255, 253, 238);
+}
+.grid {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+.grid li img {
+    width: 200px;
+    transition: transform 0.3s ease;
+}
+.grid li img:hover {
+    transform: scale(1.05);
+}
+h2.recipe-title {
+    padding-top: 100px;
+    text-align: center;
+    font-size: 40px;
+}
+.recipe-sub {
+    text-align: center;
+    font-size: 15px;
+    margin-bottom: 40px;
+}
+.item {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    margin-bottom: 80px;
+}
+.text {
+    max-width: 450px;
+}
+.recipe {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 0;
+}
+.recipe-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+    margin-bottom: 80px;
+}
+.recipe-row.right {
+    flex-direction: row-reverse;
+}
+.item img {
+    width: 400px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 15px 15px 10px 10px #ebebeb;
+    transition: transform 0.3s ease;
+}
+.item img:hover {
+    transform: scale(1.05);
+}
+.recipe-text {
+    max-width: 450px;
+    text-align: left;
+}
+.recipe-text h3 {
+    font-size: 28px;
+    font-family: "Outfit", sans-serif;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 10px;
+}
+.recipe-text p {
+    font-size: 15px;
+    line-height: 1.5;
+    color: #242424;
+}
+.text {
+    text-align: left;
+}
+.btn {
+    display: inline-block;
+    padding: 10px 24px;
+    background-color: #ff311a;
+    color: white;
+    border-radius: 6px;
+    margin-top: 10px;
+}
+.btn:hover {
+    background: #ffffff;
+    color: #000;
+}
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    justify-content: center;
+    align-items: center;
+}
+.modal:target {
+    display: flex;
+}
+.modal-content {
+    background: #fff;
+    padding: 15px;
+    border-radius: 15px;
+    width: 300px;
+    position: relative;
+    text-align: center;
+}
+.modal-content img {
+    width: 100%;
+    border-radius: 10px;
+}
+.close {
+    position: absolute;
+    top: 5px;
+    right: 10px;
+    font-size: 24px;
+    color: #333;
+}
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgb(49, 49, 49);
+    color: rgb(255, 253, 238);
+    height: 60px;
+    padding: 0 16px;
+}
